@@ -1,13 +1,13 @@
-# Natural Materia Medica Dataset
+# Natural Materia Medica Catalogue
 
 [中文](README.zh-CN.md)
 
-Structured open datasets for natural materia medica used in traditional Chinese medicine.
+A structured open catalogue for natural materia medica used in traditional Chinese medicine.
 
 This repository currently contains:
 
 - `data/nmm-chinese-pharmacopoeia-2020.csv`  
-  A curated index of 616 materia medica entries from the 2020 edition of the Chinese Pharmacopoeia, with Chinese names, Latin pharmaceutical names, English names, and source type.
+  A curated catalogue of 616 materia medica entries from the 2020 edition of the Chinese Pharmacopoeia, with Chinese names, Latin pharmaceutical names, English names, and source type.
 
 ## Data Dictionary
 
@@ -15,7 +15,7 @@ This repository currently contains:
 
 | Column | Meaning |
 | --- | --- |
-| `chp_index` | 1-based entry order in the Chinese Pharmacopoeia materia medica list for this dataset version. |
+| `chp_index` | 1-based entry order in the Chinese Pharmacopoeia materia medica list for this catalogue version. |
 | `chinese_name` | Chinese medicinal material name. |
 | `latin_name` | Latin pharmaceutical name. |
 | `english_name` | Pharmacopoeial English name. |
@@ -64,4 +64,4 @@ Unless otherwise noted, the data and documentation in this repository are releas
 
 ## Disclaimer
 
-This dataset is personally curated and may contain errors or omissions. It is provided for reference and research use only, without any guarantee of accuracy.
+This catalogue is personally curated and may contain errors or omissions. It is provided for reference and research use only, without any guarantee of accuracy.
