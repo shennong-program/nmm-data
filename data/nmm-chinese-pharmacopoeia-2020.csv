@@ -1,0 +1,617 @@
+﻿chp_index,chinese_name,latin_name,english_name,source_type
+1,一枝黄花,Solidaginis Herba,Common Goldenrod Herb,plant
+2,丁公藤,Erycibes Caulis,Obtuseleaf Erycibe Stem,plant
+3,丁香,Caryophylli Flos,Clove,plant
+4,八角茴香,Anisi Stellati Fructus,Chinese Star Anise,plant
+5,人工牛黄,Bovis Calculus Artifactus,Artificial Cow-bezoar,animal
+6,人参,Ginseng Radix et Rhizoma,Ginseng,plant
+7,人参叶,Ginseng Folium,Ginseng Leaf,plant
+8,儿茶,Catechu,Black Catechu,plant
+9,九里香,Murrayae Folium et Cacumen,Murraya Leaf and Twig,plant
+10,九香虫,Aspongopus,Stink-bug,animal
+11,刀豆,Canavaliae Semen,Jack Bean,plant
+12,三七,Notoginseng Radix et Rhizoma,Notoginseng,plant
+13,三白草,Saururi Herba,Lizardtail Herb,plant
+14,三棱,Sparganii Rhizoma,Common Burreed Tuber,plant
+15,三颗针,Berberidis Radix,Barberry Root,plant
+16,干姜,Zingiberis Rhizoma,Zingiber (Dried Ginger),plant
+17,炮姜,Zingiberis Rhizoma Praeparatum,Prepared Dried Ginger,plant
+18,干漆,Toxicodendri Resina,Dried Lacquer,plant
+19,土木香,Inulae Radix,Inula Root,plant
+20,土贝母,Bolbostematis Rhizoma,Paniculate Bolbostemma,plant
+21,土荆皮,Pseudolaricis Cortex,Golden Larch Bark,plant
+22,土茯苓,Smilacis Glabrae Rhizoma,Glabrous Greenbrier Rhizome,plant
+23,土鳖虫（䗪虫）,Eupolyphaga Steleophaga,Ground Beetle,animal
+24,大叶紫珠,Callicarpae Macrophyllae Folium,Largeleaf Beautyberry Leaf,plant
+25,大血藤,Sargentodoxae Caulis,Sargentgloryvine Stem,plant
+26,大豆黄卷,Sojae Semen Germination,Soybean Yellow Germination,plant
+27,大皂角,Gleditsiae Sinensis Fructus,Big Gleditsia,plant
+28,大青叶,Isatidis Folium,Isatis Leaf,plant
+29,大青盐,Halitum,Halite,mineral
+30,大枣,Jujubae Fructus,Jujube,plant
+31,大黄,Rhei Radix et Rhizoma,Rhubarb,plant
+32,大蒜,Allii Sativi Bulbus,Garlic Bulb,plant
+33,大蓟,Cirsii Japonici Herba,Japanese Thistle Herb,plant
+34,大蓟炭,Cirsii Japonici Herba Carbonisata,Carbonized Japanese Thistle Herb,plant
+35,大腹皮,Arecae Pericarpium,Areca Peel,plant
+36,山麦冬,Liriopes Radix,Liriope Root Tuber,plant
+37,山豆根,Sophorae Tonkinensis Radix et Rhizoma,Vietnamese Sophora Root and Rhizome,plant
+38,山茱萸,Corni Fructus,Asiatic Cornelian Cherry Fruit,plant
+39,山药,Dioscoreae Rhizoma,Common Yam Rhizome,plant
+40,山柰,Kaempferiae Rhizoma,Kaempferia Rhizome,plant
+41,山香圆叶,Turpiniae Folium,Acute Turpinia Leaf,plant
+42,山银花,Lonicerae Flos,Lonicera Flower,plant
+43,山楂,Crataegi Fructus,Hawthorn Fruit,plant
+44,山楂叶,Crataegi Folium,Hawthorn Leaf,plant
+45,山慈菇,Cremastrae Pseudobulbus Pleiones Pseudobulbus,Appendiculate Cremastra Pseudobulb,plant
+46,千年健,Homalomenae Rhizoma,Homalomena Rhizome,plant
+47,千里光,Senecionis Scandentis Herba,Climbing Groundsel Herb,plant
+48,千金子,Euphorbiae Semen,Caper Euphorbia Seed,plant
+49,千金子霜,Euphorbiae Semen Pulveratum,Caper Euphorbia Seed Powder,plant
+50,川木香,Vladimiriae Radix,Sichuan Vladimiria Root,plant
+51,川木通,Clematidis Armandii Caulis,Armand Clematis Stem,plant
+52,川贝母,Fritillariae Cirrhosae Bulbus,Tendrilleaf Fritillary Bulb,plant
+53,川牛膝,Cyathulae Radix,Medicinal Cyathula Root,plant
+54,川乌,Aconiti Radix,Common Monkshood Mother Root,plant
+55,制川乌,Aconiti Radix Cocta,Prepared Common Monkshood Mother Root,plant
+56,川芎,Chuanxiong Rhizoma,Szechwan Lovage Rhizome,plant
+57,川射干,Iridis Tectori Rhizoma,Roof Iris Rhizome,plant
+58,川楝子,Toosendan Fructus,Szechwan Chinaberry Fruit,plant
+59,广东紫珠,Callicarpae Caulis et Folium,Kwangtung Beautyberry Stem and Leaf,plant
+60,广枣,Choerospondiatis Fructus,Axillary Choerospondias Fruit,plant
+61,广金钱草,Desmodii Styracifolii Herba,Snowbellleaf Tickclover Herb,plant
+62,广藿香,Pogostemonis Herba,Cablin Patchouli Herb,plant
+63,女贞子,Ligustri Lucidi Fructus,Glossy Privet Fruit,plant
+64,小叶莲,Sinopodophylli Fructus,Common Sinopodophyllum Fruit,plant
+65,小驳骨,Gendarussae Herba,Common Gendarussa Herb,plant
+66,小茴香,Foeniculi Fructus,Fennel Fruit,plant
+67,小通草,Stachyuri Medulla,Stachyurus or Japanese Helwingia Pith,plant
+68,小蓟,Cirsii Herba,Field Thistle Herb,plant
+69,飞扬草,Euphorbiae Hirtae Herba,Garden Spurge Herb,plant
+70,马齿苋,Portulacae Herba,Purslane Herb,plant
+71,马勃,Lasiosphaera Calvatia,Puff-ball,fungal
+72,马钱子,Strychni Semen,Nux-vomica,plant
+73,马钱子粉,Strychni Semen Pulveratum,Powdered Nux-vomica,plant
+74,马鞭草,Verbenae Herba,Verbena Herb,plant
+75,王不留行,Vaccariae Semen,Cowherb Seed,plant
+76,天山雪莲,Saussureae Involucratae Herba,Snow Lotus Herb,plant
+77,天仙子,Hyoscyami Semen,Henbane Seed,plant
+78,天冬,Asparagi Radix,Cochinchinese Asparagus Root,plant
+79,天花粉,Trichosanthis Radix,Snakegourd Root,plant
+80,天竺黄,Bambusae Concretio Silicea,Tabasheer,plant
+81,天南星,Arisaematis Rhizoma,Jackinthepulpit Tuber,plant
+82,制天南星,Arisaematis Rhizoma Praeparatum,Prepared Jackinthepulpit Tuber,plant
+83,天麻,Gastrodiae Rhizoma,Tall Gastrodia Tuber,plant
+84,天葵子,Semiaquilegiae Radix,Semiaquilegia Root,plant
+85,天然冰片（右旋龙脑）,Borneolum (d-Borneolum),Natural Borneol,chemical
+86,云芝,Coriolus,Coriolus,fungal
+87,木瓜,Chaenomelis Fructus,Common Floweringquince Fruit,plant
+88,木芙蓉叶,Hibisci Mutabilis Folium,Confederate Rose Leaf,plant
+89,木香,Aucklandiae Radix,Common Aucklandia Root,plant
+90,木贼,Equiseti Hiemalis Herba,Common Scouring Rush Herb,plant
+91,木通,Akebiae Caulis,Akebia Stem,plant
+92,木棉花,Gossampini Flos,Cotton Tree Flower,plant
+93,木蝴蝶,Oroxyli Semen,Oroxylum Seed,plant
+94,木鳖子,Momordicae Semen,Cochinchina Momordica Seed,plant
+95,五加皮,Acanthopanacis Cortex,Slenderstyle Acanthopanax Bark,plant
+96,五味子,Schisandrae Chinensis Fructus,Schisandra Fruit,plant
+97,五倍子,Galla Chinensis,Chinese Gall,plant
+98,太子参,Pseudostellariae Radix,Heterophylly Falsestarwort Root,plant
+99,车前子,Plantaginis Semen,Plantain Seed,plant
+100,车前草,Plantaginis Herba,Plantain Herb,plant
+101,瓦松,Orostachys Herba,Stringy Stonecrop Herb,plant
+102,瓦楞子,Arcae Concha,Arc Shell,animal
+103,牛黄,Bovis Calculus,Cow-bezoar,animal
+104,牛蒡子,Arctii Fructus,Great Burdock Achene,plant
+105,牛膝,Achyranthis Bidentatae Radix,Twotoothed Achyranthes Root,plant
+106,毛诃子,Chebulae Fructus Immaturus,Immature Chebula Fruit,plant
+107,升麻,Cimicifugae Rhizoma,Largetrifoliolious Bugbane Rhizome,plant
+108,片姜黄,Wenyujin Rhizoma Concisum,Wenyujin Concise Rhizome,plant
+109,化橘红,Citri Grandis Exocarpium,Pummelo Peel,plant
+110,月季花,Rosae Chinensis Flos,Chinese Rose Flower,plant
+111,丹参,Salviae Miltiorrhizae Radix et Rhizoma,Danshen,plant
+112,乌药,Linderae Radix,Combined Spicebush Root,plant
+113,乌梢蛇,Zaocys,Black-tail Snake,animal
+114,乌梅,Mume Fructus,Smoked Plum,plant
+115,火麻仁,Cannabis Fructus,Hemp Seed,plant
+116,巴豆,Crotonis Fructus,Croton Fruit,plant
+117,巴豆霜,Crotonis Semen Pulveratum,Croton Seed Powder,plant
+118,巴戟天,Morindae Officinalis Radix,Morinda Root,plant
+119,水飞蓟,Silybi Fructus,Milk Thistle Fruit,plant
+120,水牛角,Bubali Cornu,Buffalo Horn,animal
+121,水红花子,Polygoni Orientalis Fructus,Prince's-feather Fruit,plant
+122,水蛭,Hirudo,Leech,animal
+123,玉竹,Polygonati Odorati Rhizoma,Fragrant Solomonseal Rhizome,plant
+124,功劳木,Mahoniae Caulis,Mahonia Stem,plant
+125,甘松,Nardostachyos Radix et Rhizoma,Jatamans Valeriana Rhizome,plant
+126,甘草,Glycyrrhizae Radix et Rhizoma,Licorice,plant
+127,炙甘草,Glycyrrhizae Radix et Rhizoma Praeparata cum Melle,Prepared Licorice Root and Rhizome,plant
+128,甘遂,Kansui Radix,Kansui Root,plant
+129,艾片（左旋龙脑）,Borneolum (l-Borneolum),Borneol (l-Borneol),chemical
+130,艾叶,Artemisiae Argyi Folium,Argy Wormwood Leaf,plant
+131,石韦,Pyrrosiae Folium,Pyrrosia Leaf,plant
+132,石吊兰,Lysionoti Herba,Lysionotus Herb,plant
+133,石决明,Haliotidis Concha,Abalone Shell,animal
+134,石菖蒲,Acori Tatarinowii Rhizoma,Grassleaf Sweetflag Rhizome,plant
+135,石斛,Dendrobii Caulis,Dendrobium Stem,plant
+136,石榴皮,Granati Pericarpium,Pomegranate Rind,plant
+137,石膏,Gypsum Fibrosum,Gypsum,mineral
+138,煅石膏,Gypsum Fibrosum Praeparatum,Calcined Gypsum,mineral
+139,布渣叶,Microctis Folium,Microcos Leaf,plant
+140,龙胆,Gentianae Radix et Rhizoma,Gentian Root,plant
+141,龙眼肉,Longan Arillus,Longan Aril,plant
+142,龙脷叶,Sauropi Folium,Dragon's Tongue Leaf,plant
+143,平贝母,Fritillariae Ussuriensis Bulbus,Ussuri Fritillary Bulb,plant
+144,北刘寄奴,Siphonostegiae Herba,Chinese Siphonostegia Herb,plant
+145,北豆根,Menispermi Rhizoma,Asiatic Moonseed Rhizome,plant
+146,北沙参,Glehniae Radix,Coastal Glehnia Root,plant
+147,四季青,Ilicis Chinensis Folium,Chinese Holly Leaf,plant
+148,生姜,Zingiberis Rhizoma Recens,Fresh Ginger,plant
+149,仙茅,Curculiginis Rhizoma,Common Curculigo Rhizome,plant
+150,仙鹤草,Agrimoniae Herba,Agrimony,plant
+151,白及,Bletillae Rhizoma,Common Bletilla Tuber,plant
+152,白术,Atractylodis Macrocephalae Rhizoma,Largehead Atractylodes Rhizome,plant
+153,白头翁,Pulsatillae Radix,Chinese Pulsatilla Root,plant
+154,白芍,Paeoniae Radix Alba,White Peony Root,plant
+155,白芷,Angelicae Dahuricae Radix,Dahurian Angelica Root,plant
+156,白附子,Typhonii Rhizoma,Giant Typhonium Rhizome,plant
+157,白茅根,Imperatae Rhizoma,Lalang Grass Rhizome,plant
+158,白矾,Alumen,Alum,mineral
+159,白果,Ginkgo Semen,Ginkgo Seed,plant
+160,白屈菜,Chelidonii Herba,Greater Celandine Herb,plant
+161,白前,Cynanchi Stauntonii Rhizoma et Radix,Willowleaf Swallowwort Rhizome,plant
+162,白扁豆,Lablab Semen Album,White Hyacinth Bean,plant
+163,白蔹,Ampelopsis Radix,Japanese Ampelopsis Root,plant
+164,白鲜皮,Dictamni Cortex,Densefruit Pittany Root-bark,plant
+165,白薇,Cynanchi Atrati Radix et Rhizoma,Blackend Swallowwort Root,plant
+166,瓜子金,Polygalae Japonicae Herba,Japanese Milkwort Herb,plant
+167,瓜蒌,Trichosanthis Fructus,Snakegourd Fruit,plant
+168,瓜蒌子,Trichosanthis Semen,Snakegourd Seed,plant
+169,炒瓜蒌子,Trichosanthis Semen Tostum,Stir-baking Snakegourd Seed,plant
+170,瓜蒌皮,Trichosanthis Pericarpium,Snakegourd Peel,plant
+171,冬瓜皮,Benincasae Exocarpium,Chinese Waxgourd Peel,plant
+172,冬虫夏草,Cordyceps,Cordyceps,fungal
+173,冬凌草,Rabdosiae Rubescentis Herba,Blushred Rabdosia Leaf,plant
+174,冬葵果,Malvae Fructus,Cluster Mallow Fruit,plant
+175,玄明粉,Natrii Sulfas Exsiccatus,Dried Sodium Sulfate,mineral
+176,玄参,Scrophulariae Radix,Figwort Root,plant
+177,半边莲,Lobeliae Chinensis Herba,Chinese Lobelia Herb,plant
+178,半枝莲,Scutellariae Barbatae Herba,Barbated Skullcup Herb,plant
+179,半夏,Pinelliae Rhizoma,Pinellia Tuber,plant
+180,法半夏,Pinelliae Rhizoma Praeparatum,Prepared Pinellia Tuber,plant
+181,姜半夏,Pinelliae Rhizoma Praeparatum cum Zingibere et Alumine,Ginger-processed Pinellia Tuber,plant
+182,清半夏,Pinelliae Rhizoma Praeparatum cum Alumine,Alum-processed Pinellia Tuber,plant
+183,母丁香,Caryophylli Fructus,Clove Fruit,plant
+184,丝瓜络,Luffae Fructus Retinervus,Loofah Sponge,plant
+185,老鹳草,Erodii Herba Geranii Herba,"Common Heron's Bill Herb, Wilford Cranesbill Herb",plant
+186,地龙,Pheretima,Earthworm,animal
+187,地枫皮,Illicii Cortex,Difengpi Bark,plant
+188,地肤子,Kochiae Fructus,Kochia Fruit,plant
+189,地骨皮,Lycii Cortex,Chinese Wolfberry Root-bark,plant
+190,地黄,Rehmanniae Radix,Rehmannia Root,plant
+191,熟地黄,Rehmanniae Radix Praeparata,Prepared Rehmannia Root,plant
+192,地榆,Sanguisorbae Radix,Garden Burnet Root,plant
+193,地锦草,Euphorbiae Humifusae Herba,Humifuse Euphorbia Herb,plant
+194,芒硝,Natrii Sulfas,Sodium Sulfate,mineral
+195,亚乎奴（锡生藤）,Tinosporae Radix,Tinospora Root,plant
+196,亚麻子,Lini Semen,Flax Seed,plant
+197,西瓜霜,Mirabilitum Praeparatum,Mirabilite Preparation,mineral
+198,西红花,Croci Stigma,Saffron,plant
+199,西青果,Chebulae Fructus Immaturus,Immature Chebula Fruit,plant
+200,西河柳,Tamaricis Cacumen,Chinese Tamarisk Twig,plant
+201,西洋参,Panacis Quinquefolii Radix,American Ginseng,plant
+202,百合,Lilii Bulbus,Lily Bulb,plant
+203,百部,Stemonae Radix,Stemona Root,plant
+204,当归,Angelicae Sinensis Radix,Chinese Angelica,plant
+205,当药,Swertiae Herba,Swertia Herb,plant
+206,虫白蜡,Cera Chinensis,Insect Wax,animal
+207,肉苁蓉,Cistanches Herba,Desertliving Cistanche,plant
+208,肉豆蔻,Myristicae Semen,Nutmeg,plant
+209,肉桂,Cinnamomi Cortex,Cassia Bark,plant
+210,朱砂,Cinnabaris,Cinnabar,mineral
+211,朱砂根,Ardisiae Crenatae Radix,Coral Ardisia Root,plant
+212,竹节参,Panacis Japonici Rhizoma,Japanese Ginseng,plant
+213,竹茹,Bambusae Caulis in Taenias,Bamboo Shavings,plant
+214,延胡索（元胡）,Corydalis Rhizoma,Corydalis Rhizome,plant
+215,华山参,Physochlainae Radix,Funneled Physochlaina Root,plant
+216,自然铜,Pyritum,Pyrite,mineral
+217,伊贝母,Fritillariae Pallidiflorae Bulbus,Pale Fritillary Bulb,plant
+218,血余炭,Crinis Carbonisatus,Carbonized Hair,animal
+219,血竭,Draconis Sanguis,Dragon's Blood,plant
+220,全蝎,Scorpio,Scorpion,animal
+221,合欢皮,Albiziae Cortex,Silktree Albizia Bark,plant
+222,合欢花,Albiziae Flos,Albizia Flower,plant
+223,决明子,Cassiae Semen,Cassia Seed,plant
+224,冰片（合成龙脑）,Borneolum Syntheticum,Borneol,chemical
+225,关黄柏,Phellodendri Amurensis Cortex,Amur Cork-tree,plant
+226,灯心草,Junci Medulla,Common Rush,plant
+227,灯盏细辛（灯盏花）,Erigerontis Herba,Erigeron Herb,plant
+228,安息香,Benzoinum,Benzoin,plant
+229,防己,Stephaniae Tetrandrae Radix,Fourstamen Stephania Root,plant
+230,防风,Saposhnikoviae Radix,Divaricate Saposhnikovia Root,plant
+231,红大戟,Knoxiae Radix,Knoxia Root,plant
+232,红花,Carthami Flos,Safflower,plant
+233,红花龙胆,Gentianae Rhodanthae Herba,Red Gentian Herb,plant
+234,红芪,Hedysari Radix,Manyinflorescenced Sweetvetch Root,plant
+235,炙红芪,Hedysari Radix Praeparata cum Melle,Prepared Manyinflorescenced Sweetvetch Root,plant
+236,红豆蔻,Galangae Fructus,Galangal Fruit,plant
+237,红参,Ginseng Radix et Rhizoma Rubra,Red Ginseng,plant
+238,红粉,Hydrargyri Oxydum Rubrum,Red Mercuric Oxide,mineral
+239,红景天,Rhodiolae Crenulatae Radix et Rhizoma,Bigflower Rhodiola Root,plant
+240,麦冬,Ophiopogonis Radix,Dwarf Lilyturf Tuber,plant
+241,麦芽,Hordei Fructus Germinatus,Malt,plant
+242,远志,Polygalae Radix,Polygala Root,plant
+243,赤小豆,Vignae Semen,Rice Bean,plant
+244,赤石脂,Halloysitum Rubrum,Red Halloysite,mineral
+245,赤芍,Paeoniae Radix Rubra,Red Peony Root,plant
+246,芫花,Genkwa Flos,Lilac Daphne Flower Bud,plant
+247,花椒,Zanthoxyli Pericarpium,Pricklyash Peel,plant
+248,花蕊石,Ophicalcitum,Ophicalcite,mineral
+249,芥子,Sinapis Semen,Mustard Seed,plant
+250,苍术,Atractylodis Rhizoma,Atractylodes Rhizome,plant
+251,苍耳子,Xanthii Fructus,Cocklebur Fruit,plant
+252,芡实,Euryales Semen,Gordon Euryale Seed,plant
+253,芦荟,Aloe,Aloe,plant
+254,芦根,Phragmitis Rhizoma,Reed Rhizome,plant
+255,苏木,Sappan Lignum,Sappan Wood,plant
+256,苏合香,Styrax,Storax,plant
+257,杜仲,Eucommiae Cortex,Eucommia Bark,plant
+258,杜仲叶,Eucommiae Folium,Eucommia Leaf,plant
+259,杠板归,Polygoni Perfoliati Herba,Perfoliate Knotweed Herb,plant
+260,巫山淫羊藿,Epimedii Wushanensis Folium,Wushan Epimedium,plant
+261,豆蔻,Amomi Fructus Rotundus,Round Cardamon Fruit,plant
+262,两头尖,Anemones Raddeanae Rhizoma,Radde Anemone Rhizome,plant
+263,两面针,Zanthoxyli Radix,Two-faced Needle Root,plant
+264,连钱草,Glechomae Herba,Glechoma Herb,plant
+265,连翘,Forsythiae Fructus,Weeping Forsythia Fruit,plant
+266,吴茱萸,Euodiae Fructus,Medicinal Euodia Fruit,plant
+267,牡丹皮,Moutan Cortex,Tree Peony Bark,plant
+268,牡荆叶,Viticis Negundo Folium,Hempleaf Negundo Chastetree Leaf,plant
+269,牡蛎,Ostreae Concha,Oyster Shell,animal
+270,体外培育牛黄,Bovis Calculus Sativus,Cow-bezoar Cultured in Vitro,animal
+271,何首乌,Polygoni Multiflori Radix,Fleeceflower Root,plant
+272,制何首乌,Polygoni Multiflori Radix Praeparata,Prepared Fleeceflower Root,plant
+273,伸筋草,Lycopodii Herba,Common Clubmoss Herb,plant
+274,皂角刺,Gleditsiae Spina,Gleditsia Spina,plant
+275,皂矾（绿矾）,Melanteritum,Melanterite,mineral
+276,佛手,Citri Sarcodactylis Fructus,Finger Citron,plant
+277,余甘子,Phyllanthi Fructus,Emblic Leafflower Fruit,plant
+278,谷芽,Setariae Fructus Germinatus,Millet Sprout,plant
+279,谷精草,Eriocauli Flos,Pipewort Flower,plant
+280,龟甲,Testudinis Carapax et Plastrum,Tortoise Carapace and Plastron,animal
+281,龟甲胶,Testudinis Carapacis et Plastri Colla,Glue of Tortoise Shell,animal
+282,辛夷,Magnoliae Flos,Magnolia Flower,plant
+283,羌活,Notopterygii Rhizoma et Radix,Notopterygium,plant
+284,沙苑子,Astragali Complanati Semen,Flatstem Milkvetch Seed,plant
+285,沙棘,Hippophae Fructus,Sea Buckthorn,plant
+286,沉香,Aquilariae Lignum Resinatum,Chinese Eaglewood Wood,plant
+287,没药,Myrrha,Myrrh,plant
+288,诃子,Chebulae Fructus,Medicine Terminalia Fruit,plant
+289,补骨脂,Psoraleae Fructus,Malaytea Scurfpea Fruit,plant
+290,灵芝,Ganoderma,Glossy Ganoderma,fungal
+291,阿胶,Asini Corii Colla,Donkey-hide Glue,animal
+292,阿魏,Ferulae Resina,Ferula,plant
+293,陈皮,Citri Reticulatae Pericarpium,Dried Tangerine Peel,plant
+294,附子,Aconiti Lateralis Radix Praeparata,Prepared Common Monkshood Daughter Root,plant
+295,忍冬藤,Lonicerae Caulis,Honeysuckle Stem,plant
+296,鸡内金,Galli Gigerii Endothelium Corneum,Chicken Gizzard-membrane,animal
+297,鸡血藤,Spatholobi Caulis,Suberect Spatholobus Stem,plant
+298,鸡骨草,Abri Herba,Canton Love-pea Vine,plant
+299,鸡冠花,Celosiae Cristatae Flos,Cockcomb Flower,plant
+300,青风藤,Sinomenii Caulis,Orientvine Stem,plant
+301,青叶胆,Swertiae Mileensis Herba,Mile Swertia Herb,plant
+302,青皮,Citri Reticulatae Pericarpium Viride,Green Tangerine Peel,plant
+303,青果,Canarii Fructus,Chinese White Olive,plant
+304,青葙子,Celosiae Semen,Feather Cockscomb Seed,plant
+305,青蒿,Artemisiae Annuae Herba,Sweet Wormwood Herb,plant
+306,青礞石,Chloriti Lapis,Chlorite Schist,mineral
+307,青黛,Indigo Naturalis,Natural Indigo,plant
+308,玫瑰花,Rosae Rugosae Flos,Rose Flower,plant
+309,苦木,Picrasmae Ramulus et Folium,Picrasma Twig and Leaf,plant
+310,苦玄参,Picriae Herba,Common Picria Herb,plant
+311,苦地丁,Corydalis Bungeanae Herba,Bunge Corydalis Herb,plant
+312,苦杏仁,Armeniacae Semen Amarum,Bitter Apricot Seed,plant
+313,苦参,Sophorae Flavescentis Radix,Lightyellow Sophora Root,plant
+314,苦楝皮,Meliae Cortex,Szechwan Chinaberry Bark,plant
+315,苘麻子,Abutili Semen,Chingma Abutilon Seed,plant
+316,枇杷叶,Eriobotryae Folium,Loquat Leaf,plant
+317,板蓝根,Isatidis Radix,Isatis Root,plant
+318,松花粉,Pini Pollen,Pine Pollen,plant
+319,枫香脂,Liquidambaris Resina,Beautiful Sweetgum Resin,plant
+320,刺五加,Acanthopanacis Senticosi Radix et Rhizoma seu Caulis,Manyprickle Acanthopanax,plant
+321,郁李仁,Pruni Semen,Dwarf Flowering Cherry Seed,plant
+322,郁金,Curcumae Radix,Turmeric Root Tuber,plant
+323,虎杖,Polygoni Cuspidati Rhizoma et Radix,Giant Knotweed Rhizome,plant
+324,昆布,Eckloniae Thallus Laminariae Thallus,Kelp,algal
+325,明党参,Changii Radix,Medicinal Changium Root,plant
+326,岩白菜,Bergeniae Rhizoma,Bergenia Rhizome,plant
+327,罗布麻叶,Apocyni Veneti Folium,Dogbane Leaf,plant
+328,罗汉果,Siraitiae Fructus,Grosvenor Momordica Fruit,plant
+329,知母,Anemarrhenae Rhizoma,Common Anemarrhena Rhizome,plant
+330,垂盆草,Sedi Herba,Stringy Stonecrop Herb,plant
+331,委陵菜,Potentillae Chinensis Herba,Chinese Cinquefoil Herb,plant
+332,使君子,Quisqualis Fructus,Rangooncreeper Fruit,plant
+333,侧柏叶,Platycladi Cacumen,Oriental Arborvitae Leafy Twig,plant
+334,佩兰,Eupatorii Herba,Fortune Eupatorium Herb,plant
+335,金龙胆草,Conyzae Herba,Conyza Herb,plant
+336,金果榄,Tinosporae Radix,Tinospora Root,plant
+337,金沸草,Inulae Flos,Inula Flower,plant
+338,金荞麦,Fagopyri Dibotryis Rhizoma,Golden Buckwheat Rhizome,plant
+339,金钱白花蛇,Bungarus Parvus,Coin-like White-banded Snake,animal
+340,金钱草,Lysimachiae Herba,Christina Loosestrife,plant
+341,金铁锁,Psammosilenes Radix,Tuniclike Psammosilene Root,plant
+342,金银花,Lonicerae Japonicae Flos,Honeysuckle Flower,plant
+343,金樱子,Rosae Laevigatae Fructus,Cherokee Rose Fruit,plant
+344,金礞石,Micae Lapis Aureus,Mica-schist,mineral
+345,乳香,Olibanum,Frankincense,plant
+346,肿节风,Sarcandrae Herba,Glabrous Sarcandra Herb,plant
+347,鱼腥草,Houttuyniae Herba,Heartleaf Houttuynia Herb,plant
+348,狗脊,Cibotii Rhizoma,Cibot Rhizome,plant
+349,京大戟,Euphorbiae Pekinensis Radix,Peking Euphorbia Root,plant
+350,闹羊花,Rhododendri Mollis Flos,Chinese Azalea Flower,plant
+351,卷柏,Selaginellae Herba,Spikemoss,plant
+352,炉甘石,Calamina,Calamine,mineral
+353,油松节,Pini Lignum Nodi,Tabularformed Pine Node,plant
+354,泽兰,Lycopi Herba,Bugleweed Herb,plant
+355,泽泻,Alismatis Rhizoma,Oriental Waterplantain Rhizome,plant
+356,降香,Dalbergiae Odoriferae Lignum,Rosewood,plant
+357,细辛,Asari Radix et Rhizoma,Asarum,plant
+358,贯叶金丝桃,Hyperici Perforati Herba,Common St. John's Wort Herb,plant
+359,珍珠,Margarita,Pearl,animal
+360,珍珠母,Margaritifera Concha,Mother-of-pearl,animal
+361,荆芥,Schizonepetae Herba,Fineleaf Schizonepeta Herb,plant
+362,荆芥炭,Schizonepetae Herba Carbonisatum,Carbonized Fineleaf Schizonepeta Herb,plant
+363,荆芥穗,Schizonepetae Spica,Fineleaf Schizonepeta Spike,plant
+364,荆芥穗炭,Schizonepetae Spica Carbonisata,Carbonized Fineleaf Schizonepeta Spike,plant
+365,茜草,Rubiae Radix et Rhizoma,Madder Root and Rhizome,plant
+366,荜茇,Piperis Longi Fructus,Long Pepper,plant
+367,荜澄茄,Litseae Fructus,Mountain Spicy Tree Fruit,plant
+368,草乌,Aconiti Kusnezoffii Radix,Kusnezoff Monkshood Root,plant
+369,制草乌,Aconiti Kusnezoffii Radix Cocta,Prepared Kusnezoff Monkshood Root,plant
+370,草乌叶,Aconiti Kusnezoffii Folium,Kusnezoff Monkshood Leaf,plant
+371,草豆蔻,Alpiniae Katsumadai Semen,Katsumada Galangal Seed,plant
+372,草果,Tsaoko Fructus,Tsaoko,plant
+373,茵陈,Artemisiae Scopariae Herba,Virgate Wormwood Herb,plant
+374,茯苓,Poria,Poria,fungal
+375,茯苓皮,Poriae Cutis,Poria Peel,fungal
+376,茺蔚子,Leonuri Fructus,Motherwort Fruit,plant
+377,胡芦巴,Trigonellae Semen,Common Fenugreek Seed,plant
+378,胡黄连,Picrorhizae Rhizoma,Figwortflower Picrorhiza Rhizome,plant
+379,胡椒,Piperis Fructus,Pepper Fruit,plant
+380,荔枝核,Litchi Semen,Litchi Seed,plant
+381,南五味子,Schisandrae Sphenantherae Fructus,Southern Magnoliavine Fruit,plant
+382,南沙参,Adenophorae Radix,Fourleaf Ladybell Root,plant
+383,南板蓝根,Baphicacanthis Cusiae Rhizoma et Radix,Baphicacanthus Root,plant
+384,南鹤虱,Carpesii Fructus,Common Carpesium Fruit,plant
+385,枳壳,Aurantii Fructus,Bitter Orange,plant
+386,枳实,Aurantii Fructus Immaturus,Immature Bitter Orange,plant
+387,柏子仁,Platycladi Semen,Arborvitae Seed,plant
+388,栀子,Gardeniae Fructus,Cape Jasmine Fruit,plant
+389,焦栀子,Gardeniae Fructus Praeparatus,Prepared Cape Jasmine Fruit,plant
+390,枸杞子,Lycii Fructus,Barbary Wolfberry Fruit,plant
+391,枸骨叶,Ilicis Cornutae Folium,Chinese Holly Leaf,plant
+392,柿蒂,Kaki Calyx,Persimmon Calyx,plant
+393,威灵仙,Clematidis Radix et Rhizoma,Clematis Root,plant
+394,厚朴,Magnoliae Officinalis Cortex,Magnolia Bark,plant
+395,厚朴花,Magnoliae Officinalis Flos,Magnolia Flower,plant
+396,砂仁,Amomi Fructus,Villous Amomum Fruit,plant
+397,牵牛子,Pharbitidis Semen,Pharbitis Seed,plant
+398,轻粉,Calomelas,Calomel,mineral
+399,鸦胆子,Bruceae Fructus,Java Brucea Fruit,plant
+400,韭菜子,Allii Tuberosi Semen,Tuber Onion Seed,plant
+401,哈蟆油,Ranae Oviductus,Forest Frog Oviduct,animal
+402,骨碎补,Drynariae Rhizoma,Fortune's Drynaria Rhizome,plant
+403,钟乳石,Stalactitum,Stalactite,mineral
+404,钩藤,Uncariae Ramulus cum Uncis,Gambirplant Stem with Hooks,plant
+405,香加皮,Periplocae Cortex,Chinese Silkvine Root-bark,plant
+406,香附,Cyperi Rhizoma,Nutgrass Galingale Rhizome,plant
+407,香橼,Citri Fructus,Citron Fruit,plant
+408,香薷,Moslae Herba,Mosla Herb,plant
+409,重楼,Paridis Rhizoma,Paris Rhizome,plant
+410,禹州漏芦,Echinopsis Radix,Globethistle Root,plant
+411,禹余粮,Limonitum,Limonite,mineral
+412,胆南星,Arisaema Cum Bile,Bile Arisaema,plant
+413,胖大海,Sterculiae Lychnophorae Semen,Boat-fruited Sterculia Seed,plant
+414,独一味,Lamiophlomis Herba,Common Lamiophlomis Herb,plant
+415,独活,Angelicae Pubescentis Radix,Doubleteeth Pubescent Angelica Root,plant
+416,急性子,Impatientis Semen,Garden Balsam Seed,plant
+417,姜黄,Curcumae Longae Rhizoma,Turmeric,plant
+418,前胡,Peucedani Radix,Hogfennel Root,plant
+419,首乌藤,Polygoni Multiflori Caulis,Tuber Fleeceflower Stem,plant
+420,洪连,Lagotidis Herba,Lagotis Herb,plant
+421,洋金花,Daturae Flos,Datura Flower,plant
+422,穿山龙,Dioscoreae Nipponicae Rhizoma,Nippon Yam Rhizome,plant
+423,穿心莲,Andrographis Herba,Common Andrographis Herb,plant
+424,络石藤,Trachelospermi Caulis et Folium,Chinese Starjasmine Stem,plant
+425,秦艽,Gentianae Macrophyllae Radix,Largeleaf Gentian Root,plant
+426,秦皮,Fraxini Cortex,Ash Bark,plant
+427,珠子参,Panacis Majoris Rhizoma,Largeleaf Japanese Ginseng Rhizome,plant
+428,莱菔子,Raphani Semen,Radish Seed,plant
+429,莲子,Nelumbinis Semen,Lotus Seed,plant
+430,莲子心,Nelumbinis Plumula,Lotus Plumule,plant
+431,莲房,Nelumbinis Receptaculum,Lotus Receptacle,plant
+432,莲须,Nelumbinis Stamen,Lotus Stamen,plant
+433,莪术,Curcumae Rhizoma,Curcuma Rhizome,plant
+434,荷叶,Nelumbinis Folium,Lotus Leaf,plant
+435,桂枝,Cinnamomi Ramulus,Cassia Twig,plant
+436,桔梗,Platycodonis Radix,Platycodon Root,plant
+437,桃仁,Persicae Semen,Peach Seed,plant
+438,桃枝,Persicae Ramulus,Peach Twig,plant
+439,核桃仁,Juglandis Semen,English Walnut Seed,plant
+440,夏天无,Corydalis Decumbentis Rhizoma,Decumbent Corydalis Rhizome,plant
+441,夏枯草,Prunellae Spica,Common Selfheal Fruit-Spike,plant
+442,柴胡,Bupleuri Radix,Chinese Thorowax Root,plant
+443,党参,Codonopsis Radix,Codonopsis Root,plant
+444,鸭跖草,Commelinae Herba,Common Dayflower Herb,plant
+445,铁皮石斛,Dendrobii Officinalis Caulis,Dendrobium Officinale Stem,plant
+446,积雪草,Centellae Herba,Asiatic Pennywort Herb,plant
+447,臭灵丹草,Laggerae Herba,Wingedtooth Laggera Leaf,plant
+448,射干,Belamcandae Rhizoma,Blackberrylily Rhizome,plant
+449,徐长卿,Cynanchi Paniculati Radix et Rhizoma,Paniculate Swallowwort Root and Rhizome,plant
+450,狼毒,Stellerae Radix,Bracteole-lacked Euphorbia Root,plant
+451,凌霄花,Campsis Flos,Trumpetcreeper Flower,plant
+452,高山辣根菜,Pegaeophyti Radix et Rhizoma,Acaulescent Pegaeophyton Root and Rhizome,plant
+453,高良姜,Alpiniae Officinarum Rhizoma,Lesser Galangal Rhizome,plant
+454,拳参,Bistortae Rhizoma,Bistort Rhizome,plant
+455,粉萆薢,Dioscoreae Hypoglaucae Rhizoma,Hypoglaucous Yam Rhizome,plant
+456,粉葛,Puerariae Thomsonii Radix,Kudzuvine Root,plant
+457,益母草,Leonuri Herba,Motherwort Herb,plant
+458,益智,Alpiniae Oxyphyllae Fructus,Sharpleaf Galangal Fruit,plant
+459,浙贝母,Fritillariae Thunbergii Bulbus,Thunberg Fritillary Bulb,plant
+460,娑罗子,Aesculi Semen,Buckeye Seed,plant
+461,海马,Hippocampus,Seahorse,animal
+462,海风藤,Piperis Kadsurae Caulis,Kadsura Pepper Stem,plant
+463,海龙,Syngnathus,Pipefish,animal
+464,海金沙,Lygodii Spora,Japanese Climbing Fern Spore,plant
+465,海螵蛸,Sepiae Endoconcha,Cuttlebone,animal
+466,海藻,Sargassum,Sargassum,algal
+467,浮萍,Spirodelae Herba,Common Ducksmeat Herb,plant
+468,通关藤,Marsdeniae Tenacissimae Caulis,Tenacious Condorvine Stem,plant
+469,通草,Tetrapanacis Medulla,Ricepaperplant Pith,plant
+470,预知子,Akebiae Fructus,Akebia Fruit,plant
+471,桑叶,Mori Folium,Mulberry Leaf,plant
+472,桑白皮,Mori Cortex,White Mulberry Root-bark,plant
+473,桑枝,Mori Ramulus,Mulberry Twig,plant
+474,桑寄生,Taxilli Herba,Chinese Taxillus Herb,plant
+475,桑椹,Mori Fructus,Mulberry Fruit,plant
+476,桑螵蛸,Mantidis Ootheca,Mantis Egg-case,animal
+477,黄山药,Dioscoreae Panthaicae Rhizoma,Huangshan Yam,plant
+478,黄芩,Scutellariae Radix,Baical Skullcap Root,plant
+479,黄芪,Astragali Radix,Milkvetch Root,plant
+480,炙黄芪,Astragali Radix Praeparata cum Melle,Prepared Milkvetch Root,plant
+481,黄连,Coptidis Rhizoma,Golden Thread,plant
+482,黄柏,Phellodendri Chinensis Cortex,Chinese Cork-tree Bark,plant
+483,黄蜀葵花,Abelmoschi Corolla,Sunset Abelmoschus Flower,plant
+484,黄精,Polygonati Rhizoma,Solomonseal Rhizome,plant
+485,黄藤,Fibraureae Caulis,Common Fibraurea Stem,plant
+486,菥蓂,Thlaspi Herba,Thlaspi Herb,plant
+487,菝葜,Smilacis Chinae Rhizoma,Chinaroot Greenbrier Rhizome,plant
+488,菟丝子,Cuscutae Semen,Dodder Seed,plant
+489,菊苣,Cichorii Herba; Cichorii Radix,Chicory Herb; Chicory Root,plant
+490,菊花,Chrysanthemi Flos,Chrysanthemum Flower,plant
+491,梅花,Mume Flos,Plum Flower,plant
+492,救必应,Ilicis Rotundae Cortex,Roundleaf Holly Bark,plant
+493,常山,Dichroae Radix,Antifeverile Dichroa Root,plant
+494,野马追,Eupatorii Lindleyani Herba,Lindley Eupatorium Herb,plant
+495,野木瓜,Stauntoniae Caulis et Folium,Stauntonia Stem and Leaf,plant
+496,野菊花,Chrysanthemi Indici Flos,Wild Chrysanthemum Flower,plant
+497,蛇床子,Cnidii Fructus,Common Cnidium Fruit,plant
+498,蛇蜕,Serpentis Periostracum,Snake Slough,animal
+499,银杏叶,Ginkgo Folium,Ginkgo Leaf,plant
+500,银柴胡,Stellariae Radix,Starwort Root,plant
+501,甜瓜子,Melo Semen,Muskmelon Seed,plant
+502,猪牙皂,Gleditsiae Fructus Abnormalis,Abnormal Gleditsia Fruit,plant
+503,猪苓,Polyporus,Polyporus,fungal
+504,猪胆粉,Suis Fellis Pulvis,Pig Gallbladder Powder,animal
+505,猫爪草,Ranunculi Ternati Radix,Catclaw Buttercup Root,plant
+506,麻黄,Ephedrae Herba,Ephedra,plant
+507,麻黄根,Ephedrae Radix et Rhizoma,Ephedra Root,plant
+508,鹿角,Cervi Cornu,Deer Horn,animal
+509,鹿角胶,Cervi Cornus Colla,Deerhorn Glue,animal
+510,鹿角霜,Cervi Cornu Degelatinatum,Degelatined Deer-horn,animal
+511,鹿茸,Cervi Cornu Pantotrichum,Pilose Antler,animal
+512,鹿衔草,Pyrolae Herba,Pyrola Herb,plant
+513,商陆,Phytolaccae Radix,Pokeberry Root,plant
+514,旋覆花,Inulae Flos,Inula Flower,plant
+515,羚羊角,Saigae Tataricae Cornu,Antelope Horn,animal
+516,断血流,Clinopodii Herba,Clinopodium Herb,plant
+517,淫羊藿,Epimedii Folium,Epimedium,plant
+518,淡竹叶,Lophatheri Herba,Common Lophatherum Herb,plant
+519,淡豆豉,Sojae Semen Praeparatum,Prepared Soybean,plant
+520,密蒙花,Buddlejae Flos,Pale Butterflybush Flower,plant
+521,续断,Dipsaci Radix,Himalayan Teasel Root,plant
+522,绵马贯众,Dryopteridis Crassirhizomatis Rhizoma,Male Fern Rhizome,plant
+523,绵马贯众炭,Dryopteridis Crassirhizomatis Rhizoma Carbonisatum,Carbonized Male Fern Rhizome,plant
+524,绵萆薢,Dioscoreae Spongiosae Rhizoma,Sponge Yam Rhizome,plant
+525,斑蝥,Mylabris,Blister Beetle,animal
+526,款冬花,Farfarae Flos,Common Coltsfoot Flower,plant
+527,葛根,Puerariae Lobatae Radix,Lobed Kudzuvine Root,plant
+528,葶苈子,Lepidii Semen Descurainiae Semen,Pepperweed Seed,plant
+529,萹蓄,Polygoni Avicularis Herba,Common Knotgrass Herb,plant
+530,楮实子,Broussonetiae Fructus,Papermulberry Fruit,plant
+531,棕榈,Trachycarpi Petiolus,Fortune Windmillpalm Petiole,plant
+532,硫黄,Sulfur,Sulfur,mineral
+533,雄黄,Realgar,Realgar,mineral
+534,紫石英,Fluoritum,Fluorite,mineral
+535,紫花地丁,Violae Herba,Tokyo Violet Herb,plant
+536,紫花前胡,Peucedani Decursivi Radix,Decursive Angelica Root,plant
+537,紫苏子,Perillae Fructus,Perilla Fruit,plant
+538,紫苏叶,Perillae Folium,Perilla Leaf,plant
+539,紫苏梗,Perillae Caulis,Perilla Stem,plant
+540,紫草,Arnebiae Radix,Arnebia Root,plant
+541,紫珠叶,Callicarpae Formosanae Folium,Callicarpa Formosana Leaf,plant
+542,紫萁贯众,Osmundae Rhizoma,Japanese Osmunda Rhizome,plant
+543,紫菀,Asteris Radix et Rhizoma,Tatarian Aster Root,plant
+544,蛤壳,Meretricis Concha,Clam Shell,animal
+545,蛤蚧,Gecko,Gecko,animal
+546,黑芝麻,Sesami Semen Nigrum,Black Sesame,plant
+547,黑豆,Sojae Semen Nigrum,Black Bean,plant
+548,黑种草子,Nigellae Semen,Nigella Seed,plant
+549,锁阳,Cynomorii Herba,Songaria Cynomorium Herb,plant
+550,筋骨草,Ajugae Herba,Decumbent Bugle Herb,plant
+551,鹅不食草,Centipedae Herba,Small Centipeda Herb,plant
+552,番泻叶,Sennae Folium,Senna Leaf,plant
+553,湖北贝母,Fritillariae Hupehensis Bulbus,Hubei Fritillary Bulb,plant
+554,滑石,Talcum,Talc,mineral
+555,滑石粉,Talci Pulvis,Talc Powder,mineral
+556,蓍草,Achilleae Herba,Alpine Yarrow Herb,plant
+557,蓝布正,Gei Herba,Lanbuzheng Herb,plant
+558,蓖麻子,Ricini Semen,Castor Seed,plant
+559,蒺藜,Tribuli Fructus,Puncturevine Caltrop Fruit,plant
+560,蒲公英,Taraxaci Herba,Dandelion,plant
+561,蒲黄,Typhae Pollen,Cattail Pollen,plant
+562,椿皮,Ailanthi Cortex,Tree-of-heaven Bark,plant
+563,槐花,Sophorae Flos,Pagodatree Flower,plant
+564,槐角,Sophorae Fructus,Pagodatree Pod,plant
+565,雷丸,Omphalia,Omphalia,fungal
+566,路路通,Liquidambaris Fructus,Beautiful Sweetgum Fruit,plant
+567,蜈蚣,Scolopendra,Centipede,animal
+568,蜂房,Vespae Nidus,Wasp Nest,animal
+569,蜂胶,Propolis,Propolis,animal
+570,蜂蜡,Cera Flava,Beeswax,animal
+571,蜂蜜,Mel,Honey,animal
+572,锦灯笼,Physalis Calyx seu Fructus,Franchet Groundcherry Calyx or Fruit,plant
+573,矮地茶,Ardisiae Japonicae Herba,Japanese Ardisia Herb,plant
+574,满山红,Rhododendri Daurici Folium,Dahurian Rhododendron Leaf,plant
+575,滇鸡血藤,Kadsurae Caulis,Kadsura Stem,plant
+576,裸花紫珠,Callicarpae nudiflorae Folium,Naked-flower Callicarpa,plant
+577,蔓荆子,Viticis Fructus,Shrub Chastetree Fruit,plant
+578,蓼大青叶,Polygoni Tinctorii Folium,Dyer's Woad Leaf,plant
+579,榧子,Torreyae Semen,Grand Torreya Seed,plant
+580,榼藤子,Entadae Semen,Entada Seed,plant
+581,槟榔,Arecae Semen,Areca Seed,plant
+582,焦槟榔,Arecae Semen Tostum,Charred Areca Seed,plant
+583,酸枣仁,Ziziphi Spinosae Semen,Spine Date Seed,plant
+584,磁石,Magnetitum,Magnetite,mineral
+585,豨莶草,Siegesbeckiae Herba,Siegesbeckia Herb,plant
+586,蜘蛛香,Valerianae Jatamansi Rhizoma et Radix,Jatamans Valeriana Rhizome,plant
+587,蝉蜕,Cicadae Periostracum,Cicada Slough,animal
+588,罂粟壳,Papaveris Pericarpium,Poppy Capsule,plant
+589,辣椒,Capsici Fructus,Hot Pepper,plant
+590,漏芦,Rhapontici Radix,Rhaponticum Root,plant
+591,赭石,Haematitum,Hematite,mineral
+592,蕤仁,Prinsepiae Nux,Hedge Prinsepia Nut,plant
+593,蕲蛇,Agkistrodon,Long-noded Pit Viper,animal
+594,槲寄生,Visci Herba,Mistletoe Herb,plant
+595,暴马子皮,Syringae Cortex,Amur Lilac Bark,plant
+596,墨旱莲,Ecliptae Herba,Eclipta Herb,plant
+597,稻芽,Oryzae Fructus Germinatus,Rice-grain Sprout,plant
+598,僵蚕,Bombyx Batryticatus,Stiff Silkworm,animal
+599,鹤虱,Carotae Fructus,Wild Carrot Fruit,plant
+600,薤白,Allii Macrostemonis Bulbus,Longstamen Onion Bulb,plant
+601,薏苡仁,Coicis Semen,Coix Seed,plant
+602,薄荷,Menthae Haplocalycis Herba,Peppermint,plant
+603,颠茄草,Belladonnae Herba,Belladonna Herb,plant
+604,橘红,Citri Exocarpium Rubrum,Red Tangerine Peel,plant
+605,橘核,Citri Reticulatae Semen,Tangerine Seed,plant
+606,藏菖蒲,Acori Calami Rhizoma,Tibet Sweetflag Rhizome,plant
+607,藁本,Ligustici Rhizoma et Radix,Chinese Lovage,plant
+608,檀香,Santali Albi Lignum,Sandalwood,plant
+609,翼首草,Pterocephali Herba,Pterocephalus Herb,plant
+610,藕节,Nelumbinis Rhizomatis Nodus,Lotus Rhizome Node,plant
+611,覆盆子,Rubi Fructus,Palmleaf Raspberry Fruit,plant
+612,瞿麦,Dianthi Herba,Lilac Pink Herb,plant
+613,翻白草,Potentillae Discoloris Herba,Discolor Cinquefoil Herb,plant
+614,蟾酥,Bufonis Venenum,Toad Venom,animal
+615,鳖甲,Trionycis Carapax,Soft-shelled Turtle Shell,animal
+616,麝香,Moschus,Musk,animal
