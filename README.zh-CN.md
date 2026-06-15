@@ -1,8 +1,8 @@
-# 天然药物材料数据集
+# 天然药材数据集
 
 [English](README.md)
 
-本仓库提供可公开使用的中药天然药物材料结构化数据。
+本仓库提供可公开使用的中药天然药材结构化数据。
 
 当前包含：
 
@@ -36,6 +36,26 @@ python3 scripts/export_nmm.py --source-type 植物药 --output exports/plant.csv
 
 ```bash
 python3 scripts/export_nmm.py --list-source-types
+```
+
+## 文档站
+
+文档站使用 VitePress。双语页面按同构目录维护：
+
+- `docs/en/`
+- `docs/zh/`
+
+本地启动：
+
+```bash
+pnpm install
+pnpm docs:dev
+```
+
+构建静态站点：
+
+```bash
+pnpm docs:build
 ```
 
 ## 许可证

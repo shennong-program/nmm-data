@@ -1,0 +1,215 @@
+:root {
+  --vp-c-brand-1: #176f6f;
+  --vp-c-brand-2: #238f8f;
+  --vp-c-brand-3: #5bb8ad;
+  --nmm-table-border: #d8e3e1;
+  --nmm-table-muted: #66736f;
+  --nmm-table-panel: #f8fbfa;
+  --nmm-table-header: #edf6f4;
+}
+
+.dark {
+  --vp-c-brand-1: #74d2c7;
+  --vp-c-brand-2: #46b9ad;
+  --vp-c-brand-3: #249b92;
+  --nmm-table-border: #314440;
+  --nmm-table-muted: #aab8b4;
+  --nmm-table-panel: #17211f;
+  --nmm-table-header: #1d302d;
+}
+
+.nmm-table-panel {
+  margin: 24px 0;
+  border: 1px solid var(--nmm-table-border);
+  border-radius: 8px;
+  background: var(--nmm-table-panel);
+  overflow: hidden;
+}
+
+.nmm-table-toolbar {
+  display: grid;
+  grid-template-columns: minmax(240px, 1fr) minmax(120px, auto);
+  gap: 12px;
+  align-items: end;
+  padding: 16px;
+  border-bottom: 1px solid var(--nmm-table-border);
+}
+
+.nmm-table-field {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+
+.nmm-table-field label {
+  color: var(--nmm-table-muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.nmm-table-source-filter {
+  grid-column: 1 / -1;
+}
+
+.nmm-table-input,
+.nmm-table-select {
+  width: 100%;
+  height: 38px;
+  border: 1px solid var(--nmm-table-border);
+  border-radius: 6px;
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+  font: inherit;
+  padding: 0 10px;
+}
+
+.nmm-table-input:focus,
+.nmm-table-select:focus {
+  border-color: var(--vp-c-brand-1);
+  outline: 2px solid color-mix(in srgb, var(--vp-c-brand-1) 24%, transparent);
+}
+
+.nmm-source-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.nmm-source-option {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  min-height: 34px;
+  border: 1px solid var(--nmm-table-border);
+  border-radius: 6px;
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+  font: inherit;
+  line-height: 1.2;
+  padding: 7px 10px;
+  cursor: pointer;
+}
+
+.nmm-source-option span {
+  color: var(--nmm-table-muted);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.nmm-source-option:hover:not(:disabled) {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
+}
+
+.nmm-source-option.is-active {
+  border-color: var(--vp-c-brand-1);
+  background: color-mix(in srgb, var(--vp-c-brand-3) 18%, var(--vp-c-bg));
+  color: var(--vp-c-brand-1);
+}
+
+.nmm-source-option:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.nmm-table-status {
+  padding: 0 16px 12px;
+  color: var(--nmm-table-muted);
+  font-size: 13px;
+}
+
+.nmm-table-scroll {
+  overflow-x: auto;
+  background: var(--vp-c-bg);
+}
+
+.nmm-table {
+  width: 100%;
+  min-width: 820px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.nmm-table th,
+.nmm-table td {
+  border-bottom: 1px solid var(--nmm-table-border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.nmm-table th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--nmm-table-header);
+  color: var(--vp-c-text-1);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.nmm-table tbody tr:hover {
+  background: color-mix(in srgb, var(--vp-c-brand-3) 9%, transparent);
+}
+
+.nmm-table-number {
+  width: 92px;
+  color: var(--nmm-table-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.nmm-table-source {
+  width: 120px;
+}
+
+.nmm-table-empty {
+  padding: 28px 16px;
+  color: var(--nmm-table-muted);
+  text-align: center;
+}
+
+.nmm-table-pager {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 14px 16px;
+}
+
+.nmm-table-pager span {
+  min-width: 110px;
+  color: var(--nmm-table-muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+.nmm-table-button {
+  min-width: 84px;
+  height: 34px;
+  border: 1px solid var(--nmm-table-border);
+  border-radius: 6px;
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+  font: inherit;
+  cursor: pointer;
+}
+
+.nmm-table-button:hover:not(:disabled) {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
+}
+
+.nmm-table-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+@media (max-width: 720px) {
+  .nmm-table-toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .nmm-table-pager {
+    justify-content: space-between;
+  }
+}

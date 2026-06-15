@@ -1,8 +1,8 @@
-# Natural Medicinal Material Registry
+# Natural Materia Medica Dataset
 
 [中文](README.zh-CN.md)
 
-Structured open datasets for natural medicinal materials used in traditional Chinese medicine.
+Structured open datasets for natural materia medica used in traditional Chinese medicine.
 
 This repository currently contains:
 
@@ -36,6 +36,26 @@ To see available categories:
 
 ```bash
 python3 scripts/export_nmm.py --list-source-types
+```
+
+## Documentation Site
+
+The documentation site is built with VitePress. Source pages are kept in mirrored language folders:
+
+- `docs/en/`
+- `docs/zh/`
+
+Run it locally:
+
+```bash
+pnpm install
+pnpm docs:dev
+```
+
+Build the static site:
+
+```bash
+pnpm docs:build
 ```
 
 ## License
