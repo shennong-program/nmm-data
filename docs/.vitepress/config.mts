@@ -38,7 +38,7 @@ export default defineConfig({
       { text: '中文', link: '/zh/' }
     ],
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/YANG-Zijie/nmm-data' }
+      { icon: 'github', link: 'https://github.com/shennong-program/nmm-data' }
     ]
   },
   locales: {
@@ -56,7 +56,7 @@ export default defineConfig({
           '/en/': enSidebar
         },
         editLink: {
-          pattern: 'https://github.com/YANG-Zijie/nmm-data/edit/main/docs/:path',
+          pattern: 'https://github.com/shennong-program/nmm-data/edit/main/docs/:path',
           text: 'Edit this page'
         },
         docFooter: {
@@ -82,7 +82,7 @@ export default defineConfig({
           '/zh/': zhSidebar
         },
         editLink: {
-          pattern: 'https://github.com/YANG-Zijie/nmm-data/edit/main/docs/:path',
+          pattern: 'https://github.com/shennong-program/nmm-data/edit/main/docs/:path',
           text: '编辑本页'
         },
         docFooter: {
